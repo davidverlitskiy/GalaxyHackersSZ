@@ -1,0 +1,33 @@
+# --- Core ML ---
+torch
+torchvision
+torchaudio
+timm
+torch-optimizer
+tqdm
+
+# --- Data science stack ---
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+Pillow
+
+# --- Astronomy / domain-specific ---
+astropy
+astroquery
+pixell
+
+# --- Config / utils ---
+dynaconf
+wget
+
+# --- Logging / experiment tracking ---
+comet_ml
+
+# --- Data formats / storage ---
+h5py
+
+# --- Segmentation / object detection ---
+ultralytics
